@@ -3,7 +3,7 @@ Model for metagenomic gut microbiome representations
 
 **"MBEmbed: self-supervised gut microbiome representations improve downstream prediction in data-limited and cross-cohort settings"**
 
-An earlier version of this work was presented at the ICML 2025 Workshop on Generative AI in Biology and the Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences: [https://openreview.net/forum?id=2JsJqQbjJn](https://openreview.net/forum?id=2JsJqQbjJn)
+*An earlier version of this work was presented at the ICML 2025 Workshop on Generative AI in Biology and the Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences: [https://openreview.net/forum?id=2JsJqQbjJn](https://openreview.net/forum?id=2JsJqQbjJn)*
 
 ---
 
